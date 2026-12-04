@@ -37,14 +37,15 @@
 
         <!-- Dependency & Plugin Versions -->
         <spring-boot.version>4.2.0</spring-boot.version>
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
         <lombok.version>1.18.48</lombok.version>
         <logback.version>1.6.8</logback.version>
         <junit-jupiter.version>6.1.3</junit-jupiter.version>
         <mockito.version>5.24.0</mockito.version>
-        <snakeyaml.version>2.6</snakeyaml.version>
+        <snakeyaml.version>2.7</snakeyaml.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
+        <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
     </properties>
 
     <dependencyManagement>
