@@ -15,3 +15,8 @@ lottery:
       maxBallNumberValue: 26
       results-pattern: (.*);(.*);(.*)
       mainNumberSetSize: 5
+    bankamillion:
+      maxMainNumberValue: 40
+      maxBallNumberValue: 40
+      results-pattern: (.*);(.*);(.*)
+      mainNumberSetSize: 6

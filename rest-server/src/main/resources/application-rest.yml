@@ -14,6 +14,8 @@ lottery:
       filepath: files/MegaMillions.txt
     powerball:
       filepath: files/PowerBall.txt
+    bankamillion:
+      filepath: files/BankaMillion.txt
 
 server:
   port: 10001
